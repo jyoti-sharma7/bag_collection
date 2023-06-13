@@ -1,0 +1,373 @@
+{
+  "Files": [
+    {
+      "Id": "F:\\asp.net\\BagCollection\\BagCollection\\BagCollection\\obj\\Release\\net6.0\\scopedcss\\projectbundle\\BagCollection.bundle.scp.css",
+      "PackagePath": "staticwebassets\\BagCollection.bundle.scp.css"
+    },
+    {
+      "Id": "F:\\asp.net\\BagCollection\\BagCollection\\BagCollection\\wwwroot\\css\\BootswatchTheme.css",
+      "PackagePath": "staticwebassets\\css\\BootswatchTheme.css"
+    },
+    {
+      "Id": "F:\\asp.net\\BagCollection\\BagCollection\\BagCollection\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "F:\\asp.net\\BagCollection\\BagCollection\\BagCollection\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "F:\\asp.net\\BagCollection\\BagCollection\\BagCollection\\wwwroot\\images\\products\\11fbfc7b-1f31-4b26-a163-434bb59ea456.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\11fbfc7b-1f31-4b26-a163-434bb59ea456.jpg"
+    },
+    {
+      "Id": "F:\\asp.net\\BagCollection\\BagCollection\\BagCollection\\wwwroot\\images\\products\\12463f6d-b299-4a3e-bbe5-8a6fe70648cb.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\12463f6d-b299-4a3e-bbe5-8a6fe70648cb.jpg"
+    },
+    {
+      "Id": "F:\\asp.net\\BagCollection\\BagCollection\\BagCollection\\wwwroot\\images\\products\\1db287e7-398f-4e6e-858d-651fa80e37ff.webp",
+      "PackagePath": "staticwebassets\\images\\products\\1db287e7-398f-4e6e-858d-651fa80e37ff.webp"
+    },
+    {
+      "Id": "F:\\asp.net\\BagCollection\\BagCollection\\BagCollection\\wwwroot\\images\\products\\27df3fb2-d00f-42dc-a38f-ae80a283c8c1.webp",
+      "PackagePath": "staticwebassets\\images\\products\\27df3fb2-d00f-42dc-a38f-ae80a283c8c1.webp"
+    },
+    {
+      "Id": "F:\\asp.net\\BagCollection\\BagCollection\\BagCollection\\wwwroot\\images\\products\\42c2c98a-609b-48e9-9fb5-50c2d875b5dc.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\42c2c98a-609b-48e9-9fb5-50c2d875b5dc.jpg"
+    },
+    {
+      "Id": "F:\\asp.net\\BagCollection\\BagCollection\\BagCollection\\wwwroot\\images\\products\\59b466d5-3b90-484d-ac1c-1c26b71d39c4.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\59b466d5-3b90-484d-ac1c-1c26b71d39c4.jpg"
+    },
+    {
+      "Id": "F:\\asp.net\\BagCollection\\BagCollection\\BagCollection\\wwwroot\\images\\products\\5c4735bd-30be-4612-adb3-c467463c9f9b.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\5c4735bd-30be-4612-adb3-c467463c9f9b.jpg"
+    },
+    {
+      "Id": "F:\\asp.net\\BagCollection\\BagCollection\\BagCollection\\wwwroot\\images\\products\\601cf0a9-9c77-48c2-8ce5-a6adae16c382.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\601cf0a9-9c77-48c2-8ce5-a6adae16c382.jpg"
+    },
+    {
+      "Id": "F:\\asp.net\\BagCollection\\BagCollection\\BagCollection\\wwwroot\\images\\products\\7272a010-b613-488a-82ae-53fcdb8543d6.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\7272a010-b613-488a-82ae-53fcdb8543d6.jpg"
+    },
+    {
+      "Id": "F:\\asp.net\\BagCollection\\BagCollection\\BagCollection\\wwwroot\\images\\products\\7e2aa43a-f0ea-48ea-b84a-27c8ebe848d8.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\7e2aa43a-f0ea-48ea-b84a-27c8ebe848d8.jpg"
+    },
+    {
+      "Id": "F:\\asp.net\\BagCollection\\BagCollection\\BagCollection\\wwwroot\\images\\products\\8163d5bd-832d-466f-986a-d5ac34590c42.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\8163d5bd-832d-466f-986a-d5ac34590c42.jpg"
+    },
+    {
+      "Id": "F:\\asp.net\\BagCollection\\BagCollection\\BagCollection\\wwwroot\\images\\products\\837e577a-e117-4b20-ac09-9dd73c6f65b1.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\837e577a-e117-4b20-ac09-9dd73c6f65b1.jpg"
+    },
+    {
+      "Id": "F:\\asp.net\\BagCollection\\BagCollection\\BagCollection\\wwwroot\\images\\products\\85988197-dd9d-4e04-9294-963516d973fe.jfif",
+      "PackagePath": "staticwebassets\\images\\products\\85988197-dd9d-4e04-9294-963516d973fe.jfif"
+    },
+    {
+      "Id": "F:\\asp.net\\BagCollection\\BagCollection\\BagCollection\\wwwroot\\images\\products\\8d4ecffa-b254-43a3-b8f6-18e0b3280daf.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\8d4ecffa-b254-43a3-b8f6-18e0b3280daf.jpg"
+    },
+    {
+      "Id": "F:\\asp.net\\BagCollection\\BagCollection\\BagCollection\\wwwroot\\images\\products\\975c1e6d-35c7-4012-8fdc-a58b972c21b1.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\975c1e6d-35c7-4012-8fdc-a58b972c21b1.jpg"
+    },
+    {
+      "Id": "F:\\asp.net\\BagCollection\\BagCollection\\BagCollection\\wwwroot\\images\\products\\9b24c3e8-1717-4906-82cd-107f8d965894.webp",
+      "PackagePath": "staticwebassets\\images\\products\\9b24c3e8-1717-4906-82cd-107f8d965894.webp"
+    },
+    {
+      "Id": "F:\\asp.net\\BagCollection\\BagCollection\\BagCollection\\wwwroot\\images\\products\\a219cf33-fd8d-4361-b238-7c282be7c83c.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\a219cf33-fd8d-4361-b238-7c282be7c83c.jpg"
+    },
+    {
+      "Id": "F:\\asp.net\\BagCollection\\BagCollection\\BagCollection\\wwwroot\\images\\products\\a6e2125a-4118-4769-9a0c-e0f031b3b6fb.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\a6e2125a-4118-4769-9a0c-e0f031b3b6fb.jpg"
+    },
+    {
+      "Id": "F:\\asp.net\\BagCollection\\BagCollection\\BagCollection\\wwwroot\\images\\products\\affc7935-ef71-4905-a742-31dbbcf06dec.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\affc7935-ef71-4905-a742-31dbbcf06dec.jpg"
+    },
+    {
+      "Id": "F:\\asp.net\\BagCollection\\BagCollection\\BagCollection\\wwwroot\\images\\products\\ba6739a9-7545-4d0a-9032-183e1af6eab1.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\ba6739a9-7545-4d0a-9032-183e1af6eab1.jpg"
+    },
+    {
+      "Id": "F:\\asp.net\\BagCollection\\BagCollection\\BagCollection\\wwwroot\\images\\products\\c57c12e1-7ab0-444e-bf2a-cdc28b399f4b.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\c57c12e1-7ab0-444e-bf2a-cdc28b399f4b.jpg"
+    },
+    {
+      "Id": "F:\\asp.net\\BagCollection\\BagCollection\\BagCollection\\wwwroot\\images\\products\\c7d2b6f0-ff9e-450e-8671-1075a552b918.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\c7d2b6f0-ff9e-450e-8671-1075a552b918.jpg"
+    },
+    {
+      "Id": "F:\\asp.net\\BagCollection\\BagCollection\\BagCollection\\wwwroot\\images\\products\\d5688112-07f6-40f8-8d68-47265fb00a8d.jfif",
+      "PackagePath": "staticwebassets\\images\\products\\d5688112-07f6-40f8-8d68-47265fb00a8d.jfif"
+    },
+    {
+      "Id": "F:\\asp.net\\BagCollection\\BagCollection\\BagCollection\\wwwroot\\images\\products\\f067346a-0a5d-4e9a-b8f1-6bf39d7024a5.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\f067346a-0a5d-4e9a-b8f1-6bf39d7024a5.jpg"
+    },
+    {
+      "Id": "F:\\asp.net\\BagCollection\\BagCollection\\BagCollection\\wwwroot\\images\\products\\f9b38cc8-6daf-4539-8010-2432c86bb6fc.webp",
+      "PackagePath": "staticwebassets\\images\\products\\f9b38cc8-6daf-4539-8010-2432c86bb6fc.webp"
+    },
+    {
+      "Id": "F:\\asp.net\\BagCollection\\BagCollection\\BagCollection\\wwwroot\\js\\product.js",
+      "PackagePath": "staticwebassets\\js\\product.js"
+    },
+    {
+      "Id": "F:\\asp.net\\BagCollection\\BagCollection\\BagCollection\\wwwroot\\js\\site.js",
+      "PackagePath": "staticwebassets\\js\\site.js"
+    },
+    {
+      "Id": "F:\\asp.net\\BagCollection\\BagCollection\\BagCollection\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "PackagePath": "staticwebassets\\lib\\bootstrap"
+    },
+    {
+      "Id": "F:\\asp.net\\BagCollection\\BagCollection\\BagCollection\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "F:\\asp.net\\BagCollection\\BagCollection\\BagCollection\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "F:\\asp.net\\BagCollection\\BagCollection\\BagCollection\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "F:\\asp.net\\BagCollection\\BagCollection\\BagCollection\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "F:\\asp.net\\BagCollection\\BagCollection\\BagCollection\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "F:\\asp.net\\BagCollection\\BagCollection\\BagCollection\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "F:\\asp.net\\BagCollection\\BagCollection\\BagCollection\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "F:\\asp.net\\BagCollection\\BagCollection\\BagCollection\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "F:\\asp.net\\BagCollection\\BagCollection\\BagCollection\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "F:\\asp.net\\BagCollection\\BagCollection\\BagCollection\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "F:\\asp.net\\BagCollection\\BagCollection\\BagCollection\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "F:\\asp.net\\BagCollection\\BagCollection\\BagCollection\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "F:\\asp.net\\BagCollection\\BagCollection\\BagCollection\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "F:\\asp.net\\BagCollection\\BagCollection\\BagCollection\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "F:\\asp.net\\BagCollection\\BagCollection\\BagCollection\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "F:\\asp.net\\BagCollection\\BagCollection\\BagCollection\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "F:\\asp.net\\BagCollection\\BagCollection\\BagCollection\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "F:\\asp.net\\BagCollection\\BagCollection\\BagCollection\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "F:\\asp.net\\BagCollection\\BagCollection\\BagCollection\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "F:\\asp.net\\BagCollection\\BagCollection\\BagCollection\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "F:\\asp.net\\BagCollection\\BagCollection\\BagCollection\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "F:\\asp.net\\BagCollection\\BagCollection\\BagCollection\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "F:\\asp.net\\BagCollection\\BagCollection\\BagCollection\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "F:\\asp.net\\BagCollection\\BagCollection\\BagCollection\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "F:\\asp.net\\BagCollection\\BagCollection\\BagCollection\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css"
+    },
+    {
+      "Id": "F:\\asp.net\\BagCollection\\BagCollection\\BagCollection\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "F:\\asp.net\\BagCollection\\BagCollection\\BagCollection\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "F:\\asp.net\\BagCollection\\BagCollection\\BagCollection\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "F:\\asp.net\\BagCollection\\BagCollection\\BagCollection\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "F:\\asp.net\\BagCollection\\BagCollection\\BagCollection\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "F:\\asp.net\\BagCollection\\BagCollection\\BagCollection\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "F:\\asp.net\\BagCollection\\BagCollection\\BagCollection\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "F:\\asp.net\\BagCollection\\BagCollection\\BagCollection\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "F:\\asp.net\\BagCollection\\BagCollection\\BagCollection\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "F:\\asp.net\\BagCollection\\BagCollection\\BagCollection\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "F:\\asp.net\\BagCollection\\BagCollection\\BagCollection\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "F:\\asp.net\\BagCollection\\BagCollection\\BagCollection\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "F:\\asp.net\\BagCollection\\BagCollection\\BagCollection\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "F:\\asp.net\\BagCollection\\BagCollection\\BagCollection\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "F:\\asp.net\\BagCollection\\BagCollection\\BagCollection\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "F:\\asp.net\\BagCollection\\BagCollection\\BagCollection\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js"
+    },
+    {
+      "Id": "F:\\asp.net\\BagCollection\\BagCollection\\BagCollection\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "F:\\asp.net\\BagCollection\\BagCollection\\BagCollection\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "F:\\asp.net\\BagCollection\\BagCollection\\BagCollection\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "F:\\asp.net\\BagCollection\\BagCollection\\BagCollection\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
+    },
+    {
+      "Id": "F:\\asp.net\\BagCollection\\BagCollection\\BagCollection\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "F:\\asp.net\\BagCollection\\BagCollection\\BagCollection\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "F:\\asp.net\\BagCollection\\BagCollection\\BagCollection\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\LICENSE.md"
+    },
+    {
+      "Id": "F:\\asp.net\\BagCollection\\BagCollection\\BagCollection\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.js"
+    },
+    {
+      "Id": "F:\\asp.net\\BagCollection\\BagCollection\\BagCollection\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.min.js"
+    },
+    {
+      "Id": "F:\\asp.net\\BagCollection\\BagCollection\\BagCollection\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.js"
+    },
+    {
+      "Id": "F:\\asp.net\\BagCollection\\BagCollection\\BagCollection\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+    },
+    {
+      "Id": "F:\\asp.net\\BagCollection\\BagCollection\\BagCollection\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery\\LICENSE.txt"
+    },
+    {
+      "Id": "F:\\asp.net\\BagCollection\\BagCollection\\BagCollection\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.js"
+    },
+    {
+      "Id": "F:\\asp.net\\BagCollection\\BagCollection\\BagCollection\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.js"
+    },
+    {
+      "Id": "F:\\asp.net\\BagCollection\\BagCollection\\BagCollection\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
+    },
+    {
+      "Id": "obj\\Release\\net6.0\\staticwebassets\\msbuild.BagCollection.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Release\\net6.0\\staticwebassets\\msbuild.build.BagCollection.props",
+      "PackagePath": "build\\BagCollection.props"
+    },
+    {
+      "Id": "obj\\Release\\net6.0\\staticwebassets\\msbuild.buildMultiTargeting.BagCollection.props",
+      "PackagePath": "buildMultiTargeting\\BagCollection.props"
+    },
+    {
+      "Id": "obj\\Release\\net6.0\\staticwebassets\\msbuild.buildTransitive.BagCollection.props",
+      "PackagePath": "buildTransitive\\BagCollection.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

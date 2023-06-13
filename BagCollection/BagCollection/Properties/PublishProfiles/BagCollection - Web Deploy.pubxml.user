@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+This file is used by the publish/package process of your Web project. You can customize the behavior of this process
+by editing this MSBuild file. In order to learn more about this please visit https://go.microsoft.com/fwlink/?LinkID=208121. 
+-->
+<Project>
+  <PropertyGroup>
+    <TimeStampOfAssociatedLegacyPublishXmlFile />
+    <EncryptedPassword>AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAOtP753ZBVEGygpSmzgFcPwAAAAACAAAAAAAQZgAAAAEAACAAAACjrN4su5865WGcaITU5nEzSC9JlcMyagts2i7ThCBniQAAAAAOgAAAAAIAACAAAADePcjdBzXbj7rKgBey+n/KJDgbmogTF6Z1n5Y0GcU/UoAAAADn6/Fiyck80T7bkXeXCONcwWg2cNJr7qQx76ktmXYuWDgFoDMMKKXBdkfFrzvxTnq7EjofpYVrvu5NdjSu0fjeg/zrJjRvAQgDZBI521RciGa12rNMEPLxlUxseJaxaVMBZMHOE6+A6HJjNyl1SmL3FctS8Tg8T+RzTxXfUgJzCUAAAADCZI+aAawqc/XhNOS147Ec8flQV8KqFJ79+/0fy7UvhFvVX99SrGPAGw5dTXdlc+C6g2XukAlnMHD0Am0AtJve</EncryptedPassword>
+    <History>True|2023-06-07T11:31:50.0729706Z;True|2023-06-06T19:32:47.9490397+05:45;True|2023-06-05T19:50:56.0902195+05:45;</History>
+    <LastFailureDetails />
+  </PropertyGroup>
+  <ItemGroup>
+    <DestinationConnectionStrings Include="DefaultConnection">
+      <Value>Server=tcp:bagcollectionserver.database.windows.net,1433%3bInitial Catalog=bagcollection_db%3bPersist Security Info=False%3bUser ID=admin-sql%3bPassword=BgcL123%2a#%3bMultipleActiveResultSets=False%3bEncrypt=True%3bTrustServerCertificate=False%3bConnection Timeout=30%3b</Value>
+    </DestinationConnectionStrings>
+  </ItemGroup>
+</Project>

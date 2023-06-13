@@ -1,0 +1,12 @@
+F:\asp.net\BagCollection\BagCollection\BagCollection.Utility\bin\Release\net6.0\BagCollection.Utility.deps.json
+F:\asp.net\BagCollection\BagCollection\BagCollection.Utility\bin\Release\net6.0\BagCollection.Utility.dll
+F:\asp.net\BagCollection\BagCollection\BagCollection.Utility\bin\Release\net6.0\BagCollection.Utility.pdb
+F:\asp.net\BagCollection\BagCollection\BagCollection.Utility\obj\Release\net6.0\BagCollection.Utility.csproj.AssemblyReference.cache
+F:\asp.net\BagCollection\BagCollection\BagCollection.Utility\obj\Release\net6.0\BagCollection.Utility.GeneratedMSBuildEditorConfig.editorconfig
+F:\asp.net\BagCollection\BagCollection\BagCollection.Utility\obj\Release\net6.0\BagCollection.Utility.AssemblyInfoInputs.cache
+F:\asp.net\BagCollection\BagCollection\BagCollection.Utility\obj\Release\net6.0\BagCollection.Utility.AssemblyInfo.cs
+F:\asp.net\BagCollection\BagCollection\BagCollection.Utility\obj\Release\net6.0\BagCollection.Utility.csproj.CoreCompileInputs.cache
+F:\asp.net\BagCollection\BagCollection\BagCollection.Utility\obj\Release\net6.0\BagCollection.Utility.dll
+F:\asp.net\BagCollection\BagCollection\BagCollection.Utility\obj\Release\net6.0\refint\BagCollection.Utility.dll
+F:\asp.net\BagCollection\BagCollection\BagCollection.Utility\obj\Release\net6.0\BagCollection.Utility.pdb
+F:\asp.net\BagCollection\BagCollection\BagCollection.Utility\obj\Release\net6.0\ref\BagCollection.Utility.dll
